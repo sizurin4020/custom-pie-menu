@@ -1,0 +1,23 @@
+{
+  "version": "v1",
+  "blocklist": [],
+  "assetlib_auth_method": "PER_LIBRARY",
+  "data": [
+    {
+      "schema_version": "1.0.0",
+      "id": "custom_pie_menu",
+      "name": "Custom Pie Menu",
+      "tagline": "Customizable pie menu that changes per mode and editor",
+      "version": "2.1.8",
+      "type": "add-on",
+      "maintainer": "szrn",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "blender_version_min": "5.0.1",
+      "archive_url": "./custom_pie_menu-2.1.8.zip",
+      "archive_size": 34175,
+      "archive_hash": "sha256:c3e08dbea0a98f35ae3e9a238200aafbf90fac476ad7ca40bb429c759616aafc"
+    }
+  ]
+}
