@@ -3,6 +3,12 @@
 モードやエディターごとに内容が変わる、カスタマイズ可能なBlender用パイメニューです。
 Qキーで開き、右クリックから項目を登録できます。
 
+## ダウンロード
+
+[![Download](https://img.shields.io/badge/Download-Custom%20Pie%20Menu-brightgreen?style=for-the-badge)](https://github.com/sizurin4020/custom-pie-menu/releases/latest/download/custom_pie_menu.zip)
+
+zipをダウンロードして、そのままBlenderのウィンドウにドラッグ＆ドロップするとインストールできます。
+
 ## インストール（自動アップデート対応）
 
 1. Blenderの **編集 → プリファレンス → 拡張機能を取得** を開く
