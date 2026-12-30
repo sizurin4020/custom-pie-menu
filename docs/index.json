@@ -16,8 +16,8 @@
       ],
       "blender_version_min": "5.0.1",
       "archive_url": "./custom_pie_menu-2.1.8.zip",
-      "archive_size": 34627,
-      "archive_hash": "sha256:6f12f13292697a5e656e2cd19810909596ed7c22d1cb4899a9c106ed87bf0f90"
+      "archive_size": 34332,
+      "archive_hash": "sha256:db3257fd69a3dc92e697b62e3400438fbf862514c27a5ced244023946b87a92d"
     }
   ]
 }
