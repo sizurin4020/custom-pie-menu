@@ -3,7 +3,7 @@
 好きなショートカットキーを一つにまとめられる、カスタマイズ可能なBlender用パイメニューです\
 Qキーで開き、登録したい機能を右クリックから項目を登録できます
 
-## ダウンロード
+## ダウンロード　(自動アップデート対応は下記↓↓↓)
 
 [![Download](https://img.shields.io/badge/Download-Custom%20Pie%20Menu-brightgreen?style=for-the-badge)](https://github.com/sizurin4020/custom-pie-menu/releases/latest/download/custom_pie_menu.zip)
 
